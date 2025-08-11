@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Spark Pro Care</title><meta name="description" content="Request a quote for services in Houston.">
+<meta property="og:title" content="Contact — Spark Pro Care"><meta property="og:description" content="Request a quote for services in Houston.">
+<meta property="og:type" content="website"><meta property="og:image" content="/assets/img/og-image.png">
+<link rel="icon" href="/assets/img/favicon.png"><link rel="stylesheet" href="/assets/css/styles.css">
+</head><body>
+<header class="site-header"><div class="container header-inner">
+  <a class="logo" href="/index.html"><span class="spark">Spark</span> Pro Care</a>
+  <nav class="nav" id="siteNav" aria-label="Primary">
+    <a href="/index.html">Home</a>
+    <div class="dropdown">
+      <button class="dropbtn" aria-haspopup="true" aria-expanded="false">Services</button>
+      <div class="dropdown-menu" role="menu">
+        <a href="/services/car-detailing.html">Car Detailing</a>
+        <a href="/services/window-cleaning.html">Window Cleaning</a>
+        <a href="/services/yard-garden.html">Yard & Garden Care</a>
+        <a href="/services/bin-cleaning.html">Trash Bin Cleaning</a>
+        <a href="/services/gutter-cleaning.html">Gutter Cleaning</a>
+        <a href="/services/pet-waste.html">Pet Waste Removal</a>
+        <a href="/services/christmas-lights.html">Christmas Lights</a>
+      </div>
+    </div>
+    <a href="/pricing.html">Pricing</a>
+    <a href="/about.html">About</a>
+    <a href="/contact.html" class="btn btn-primary">Get a Quote</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-controls="siteNav" aria-expanded="false" aria-label="Menu">
+    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+  </button>
+</div></header>
+<main><section class="section"><div class="container">
+<h1 class="section-title">Get a Quote</h1>
+<form id="contactForm" class="form" novalidate>
+  <div class="grid form-grid">
+    <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" required placeholder="Your name"><small class="error"></small></div>
+    <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required placeholder="you@example.com"><small class="error"></small></div>
+    <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="(xxx) xxx-xxxx"><small class="error"></small></div>
+    <div class="field"><label for="service">Service</label><input id="service" name="service" type="text" placeholder="Selected service"><small class="error"></small></div>
+    <div class="field"><label for="price">Quoted / Starting Price</label><input id="price" name="price" type="text" placeholder="$"><small class="error"></small></div>
+  </div>
+  <div class="field"><label for="message">Details (address, schedule, notes)</label><textarea id="message" name="message" rows="5" required></textarea><small class="error"></small></div>
+  <div class="form-actions"><button type="submit" class="btn btn-primary">Send Request</button><p class="form-note">We’ll wire this to email next.</p></div>
+</form>
+</div></section></main><footer class="site-footer"><div class="container footer-inner">
+<p>© <span id="year"></span> Spark Pro Care — Houston, TX</p>
+<div class="social"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">LinkedIn</a></div>
+</div></footer>
+<script src="/assets/js/script.js" defer></script>
+</body></html>
